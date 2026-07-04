@@ -1,6 +1,6 @@
 # Jared Edberg
 
-Pricing strategy and product leader based in Phoenix, AZ. Currently leading pricing at [Nevados](https://nevados.com), a utility-scale solar hardware startup, after running product management there. Before Nevados: operations programs at Square, capital project management at Chevron.
+Pricing strategy and product leader based in Phoenix, AZ. Currently leading Strategy and Business Operations at [Nevados](https://nevados.com), a utility-scale solar hardware startup, after running product management there. Before Nevados: operations programs at Square, capital project management at Chevron.
 
 Exploring new roles in product management, business operations, revenue operations, and GTM strategy.
 
